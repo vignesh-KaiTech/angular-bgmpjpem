@@ -1,0 +1,88 @@
+/* Add application styles & imports to this file! */
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.header h1 {
+  font-size: 24px;
+  margin-bottom: 0.5rem;
+}
+.header p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+th {
+  background: #f7f7f7;
+  font-weight: bold;
+}
+tr:hover {
+  background: #f9f9f9;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-primary {
+  background: #007bff;
+  color: white;
+}
+.btn-primary:hover {
+  background: #0056b3;
+}
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+.btn-secondary:hover {
+  background: #545b62;
+}
+
+/* Loading / Error */
+.loading,
+.error {
+  text-align: center;
+  padding: 1rem;
+}
+.error p {
+  color: red;
+  margin-bottom: 0.5rem;
+}
